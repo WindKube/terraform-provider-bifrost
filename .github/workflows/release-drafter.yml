@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - master
+      - rd-test-base
   # Labels pull requests from forks too. Safe: no checkout, no PR code runs.
   pull_request_target: # zizmor: ignore[dangerous-triggers]
     types: [opened, reopened, synchronize, edited]
